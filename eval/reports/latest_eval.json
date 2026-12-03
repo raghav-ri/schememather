@@ -1,0 +1,287 @@
+{
+  "run_name": "synthetic-eval-harness",
+  "profiles_evaluated": 60,
+  "schemes_evaluated": 12,
+  "eligibility": {
+    "rules_only": {
+      "accuracy": 1.0,
+      "total": 720,
+      "per_label": {
+        "Eligible": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 337
+        },
+        "Partially Eligible": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 40
+        },
+        "Not Eligible": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 343
+        }
+      }
+    },
+    "semantic_only": {
+      "accuracy": 0.5208,
+      "total": 720,
+      "per_label": {
+        "Eligible": {
+          "precision": 0.5672,
+          "recall": 0.4006,
+          "f1": 0.4696,
+          "support": 337
+        },
+        "Partially Eligible": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 40
+        },
+        "Not Eligible": {
+          "precision": 0.4979,
+          "recall": 0.6997,
+          "f1": 0.5818,
+          "support": 343
+        }
+      }
+    },
+    "hybrid": {
+      "accuracy": 1.0,
+      "total": 720,
+      "per_label": {
+        "Eligible": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 337
+        },
+        "Partially Eligible": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 40
+        },
+        "Not Eligible": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 343
+        }
+      }
+    }
+  },
+  "ranking": {
+    "rules_only": {
+      "mrr": 1.0,
+      "precision@1": 1.0,
+      "recall@1": 0.1977,
+      "ndcg@1": 1.0,
+      "precision@3": 1.0,
+      "recall@3": 0.593,
+      "ndcg@3": 1.0,
+      "precision@5": 0.95,
+      "recall@5": 0.9259,
+      "ndcg@5": 1.0
+    },
+    "semantic_only": {
+      "mrr": 0.7336,
+      "precision@1": 0.5833,
+      "recall@1": 0.1125,
+      "ndcg@1": 0.5833,
+      "precision@3": 0.4278,
+      "recall@3": 0.2399,
+      "ndcg@3": 0.4595,
+      "precision@5": 0.4233,
+      "recall@5": 0.4015,
+      "ndcg@5": 0.4603
+    },
+    "hybrid_bm25_on": {
+      "mrr": 0.975,
+      "precision@1": 0.95,
+      "recall@1": 0.1874,
+      "ndcg@1": 0.95,
+      "precision@3": 0.9333,
+      "recall@3": 0.55,
+      "ndcg@3": 0.9372,
+      "precision@5": 0.9167,
+      "recall@5": 0.8942,
+      "ndcg@5": 0.9574
+    },
+    "hybrid_bm25_off": {
+      "mrr": 1.0,
+      "precision@1": 1.0,
+      "recall@1": 0.1977,
+      "ndcg@1": 1.0,
+      "precision@3": 1.0,
+      "recall@3": 0.593,
+      "ndcg@3": 1.0,
+      "precision@5": 0.9467,
+      "recall@5": 0.9231,
+      "ndcg@5": 0.9978
+    },
+    "ablation_w_06_02_02": {
+      "mrr": 0.9917,
+      "precision@1": 0.9833,
+      "recall@1": 0.1949,
+      "ndcg@1": 0.9833,
+      "precision@3": 0.9667,
+      "recall@3": 0.5716,
+      "ndcg@3": 0.9716,
+      "precision@5": 0.9167,
+      "recall@5": 0.8942,
+      "ndcg@5": 0.9695
+    },
+    "ablation_w_04_04_02": {
+      "mrr": 0.9667,
+      "precision@1": 0.9333,
+      "recall@1": 0.1841,
+      "ndcg@1": 0.9333,
+      "precision@3": 0.9278,
+      "recall@3": 0.5472,
+      "ndcg@3": 0.9294,
+      "precision@5": 0.9133,
+      "recall@5": 0.8909,
+      "ndcg@5": 0.9515
+    }
+  },
+  "rag": {
+    "samples": 60,
+    "citation_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "mean_latency_ms": 0.01,
+    "p95_latency_ms": 0.01
+  },
+  "fairness": {
+    "overall_accuracy": 1.0,
+    "max_allowed_gap": 0.05,
+    "passed_fairness_gate": true,
+    "violations": [],
+    "groups": {
+      "gender": {
+        "female": {
+          "count": 336,
+          "accuracy": 1.0,
+          "gap_below_overall": 0.0,
+          "passed": true
+        },
+        "male": {
+          "count": 336,
+          "accuracy": 1.0,
+          "gap_below_overall": 0.0,
+          "passed": true
+        },
+        "non_binary": {
+          "count": 48,
+          "accuracy": 1.0,
+          "gap_below_overall": 0.0,
+          "passed": true
+        }
+      },
+      "social_category": {
+        "EWS": {
+          "count": 144,
+          "accuracy": 1.0,
+          "gap_below_overall": 0.0,
+          "passed": true
+        },
+        "General": {
+          "count": 144,
+          "accuracy": 1.0,
+          "gap_below_overall": 0.0,
+          "passed": true
+        },
+        "OBC": {
+          "count": 144,
+          "accuracy": 1.0,
+          "gap_below_overall": 0.0,
+          "passed": true
+        },
+        "SC": {
+          "count": 144,
+          "accuracy": 1.0,
+          "gap_below_overall": 0.0,
+          "passed": true
+        },
+        "ST": {
+          "count": 144,
+          "accuracy": 1.0,
+          "gap_below_overall": 0.0,
+          "passed": true
+        }
+      },
+      "region": {
+        "Bihar": {
+          "count": 48,
+          "accuracy": 1.0,
+          "gap_below_overall": 0.0,
+          "passed": true
+        },
+        "Haryana": {
+          "count": 72,
+          "accuracy": 1.0,
+          "gap_below_overall": 0.0,
+          "passed": true
+        },
+        "Maharashtra": {
+          "count": 84,
+          "accuracy": 1.0,
+          "gap_below_overall": 0.0,
+          "passed": true
+        },
+        "Punjab": {
+          "count": 432,
+          "accuracy": 1.0,
+          "gap_below_overall": 0.0,
+          "passed": true
+        },
+        "Rajasthan": {
+          "count": 72,
+          "accuracy": 1.0,
+          "gap_below_overall": 0.0,
+          "passed": true
+        },
+        "Uttar Pradesh": {
+          "count": 12,
+          "accuracy": 1.0,
+          "gap_below_overall": 0.0,
+          "passed": true
+        }
+      },
+      "language": {
+        "en": {
+          "count": 240,
+          "accuracy": 1.0,
+          "gap_below_overall": 0.0,
+          "passed": true
+        },
+        "hi": {
+          "count": 240,
+          "accuracy": 1.0,
+          "gap_below_overall": 0.0,
+          "passed": true
+        },
+        "pa": {
+          "count": 240,
+          "accuracy": 1.0,
+          "gap_below_overall": 0.0,
+          "passed": true
+        }
+      }
+    }
+  },
+  "targets_met": {
+    "eligibility_accuracy_ge_90": true,
+    "precision_at_5_ge_075": true,
+    "fairness_gate_passed": true
+  },
+  "charts": [
+    "C:\\Users\\RAMAN\\.gemini\\antigravity\\scratch\\schemematch\\eval\\reports\\system_comparison.svg",
+    "C:\\Users\\RAMAN\\.gemini\\antigravity\\scratch\\schemematch\\eval\\reports\\fairness_by_group.svg"
+  ]
+}

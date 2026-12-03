@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+/* WCAG-AA visible keyboard focus */
+*:focus-visible {
+  outline: 3px solid #14539a;
+  outline-offset: 2px;
+}
+
+/* Low-bandwidth mode reduces shadows & animations */
+body.low-bandwidth * {
+  transition: none !important;
+  animation: none !important;
+  box-shadow: none !important;
+}

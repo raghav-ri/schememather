@@ -1,0 +1,9 @@
+{
+  "name": "AI-Driven SchemeMatch",
+  "short_name": "SchemeMatch",
+  "description": "Explainable government scheme recommendation platform for entrepreneurs in India",
+  "start_url": "/en",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#14539a"
+}
